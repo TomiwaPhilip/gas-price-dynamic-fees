@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-pragma solidity ^0.8.0;
+pragma solidity 0.8.26;
 
 import {BaseHook} from "v4-periphery/src/utils/BaseHook.sol";
 import {IPoolManager} from "v4-core/interfaces/IPoolManager.sol";
@@ -68,7 +68,7 @@ contract DynamicFeesHook is BaseHook {
 
     function _beforeSwap(
         address,
-        PoolKey calldata key,
+        PoolKey calldata,
         SwapParams calldata,
         bytes calldata
     ) internal view override returns (bytes4, BeforeSwapDelta, uint24) {
